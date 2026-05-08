@@ -118,7 +118,7 @@ function UserProfile() {
   
 function UserSettings() {
   const { user } = React.useContext(UserContext);
-  return <p>UserSettings: Manage {user.name}! </p>;
+  return <p>UserSettings: Managing {user.name}! </p>;
 }`}
             />
 
