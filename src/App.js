@@ -440,6 +440,7 @@ function RenderDemo() {
   const [logs, setLogs] = useState([]);
   const renderCount = useRef(0);
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     renderCount.current += 1;
     setLogs(prev => [...prev, `Render at ${new Date().toLocaleTimeString()}`]);
